@@ -4,8 +4,8 @@
 Track daily progress through Data Structures and Algorithms problems from LeetCode and Striver's A2Z DSA Course. Update the date, targets, and checkboxes each day.
 
 ## Daily Plan (update each day)
-- **Date**: <!-- fill today’s date -->
-- [ ] Solve 1 Easy
+- **Date**: 12-12-2025
+- [X] Solve 1 Easy
 - [ ] Solve 1 Medium
 - [ ] Review 1 past solution (any difficulty)
 - [ ] Write/refresh notes for today’s problems
@@ -15,7 +15,7 @@ Track daily progress through Data Structures and Algorithms problems from LeetCo
 
 ### Arrays
 - **Easy**
-  - [ ] Problem (Easy) 1
+  - [X] Problem (Easy) 1
   - [ ] Problem (Easy) 2
 - **Medium**
   - [ ] Problem (Medium) 1
@@ -73,9 +73,9 @@ Track daily progress through Data Structures and Algorithms problems from LeetCo
   - [ ] Problem (Hard) 1
 
 ## Progress
-- **Total Problems**: <!-- update -->
-- **Completed**: <!-- update -->
-- **In Progress**: <!-- update -->
+- **Total Problems**: 1 
+- **Completed**: 1
+- **In Progress**: 0
 
 ## Resources
 - [LeetCode](https://leetcode.com)
